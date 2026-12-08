@@ -6,7 +6,7 @@ A modular Flask web application for an AI-powered customer support assistant. It
 
 ## 🚀 Live App
 
-👉 **[Click here to open the Live App]()**
+👉 **[Click here to open the Live App](https://customer-support-ai-lime.vercel.app/)**
 
 ![Customer-Support-AI](images/Customer-Support%20AI.png)
 
